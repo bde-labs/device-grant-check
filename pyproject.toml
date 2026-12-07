@@ -17,6 +17,7 @@ device-grant-check = "device_grant_check.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bde-labs/device-grant-check"
+Repository = "https://github.com/bde-labs/device-grant-check"
 Issues = "https://github.com/bde-labs/device-grant-check/issues"
 
 [tool.setuptools]
