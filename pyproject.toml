@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "device-grant-check"
+version = "0.1.0"
+description = "Offline checker for saved OAuth 2.0 device-flow transcripts: RFC 8628 fields, user-code entropy and polling."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["oauth", "oauth2", "device-flow", "rfc8628", "device-authorization", "cli", "security", "linter"]
+
+[project.scripts]
+device-grant-check = "device_grant_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/device-grant-check"
+Issues = "https://github.com/bde-labs/device-grant-check/issues"
+
+[tool.setuptools]
+packages = ["device_grant_check"]
