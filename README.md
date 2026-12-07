@@ -1,3 +1,5 @@
+# device-grant-check
+
 Check one saved OAuth 2.0 device-code login (RFC 8628) offline: the server's device response, how guessable the user code is, whether the client polled correctly, and the server metadata.
 
 [![Checks](https://github.com/bde-labs/device-grant-check/actions/workflows/checks.yml/badge.svg)](https://github.com/bde-labs/device-grant-check/actions/workflows/checks.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![Zero dependencies](https://img.shields.io/badge/dependencies-zero-green) ![MIT](https://img.shields.io/badge/license-MIT-green)
